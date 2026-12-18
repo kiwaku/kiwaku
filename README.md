@@ -1,19 +1,20 @@
 # Hi, I'm Kayra Arai Ozturk 👋
 
-I build things across security, AI inference and RF, usually somewhere
-between hardware and software.
+I build things across security, AI inference and RF.
 
-I grew up in Tokyo, studied Computer Science at the University of Manchester,
-and have worked across Asia, Europe and North America. I'm a native speaker
-of both Japanese and English.
+Studied Computer Science at the University of Manchester,
+and have worked across Asia, Europe and North America.
+Native Japanese and English speaker.
 
-I previously interned in enterprise security at **Mercari** and co-founded
-**LAIVU**, where we've raised $35K+ in investor funding and had our original
-project featured on **NHK**. These days, I'm also building Fittomo, a health
-app available on the App Store.
+I previously interned as enterprise security engineer at **Mercari** and co-founded
+**LAIVU**, where we've raised $35K+ in investor funding (also had our original
+project featured on **NHK**). These days I'm a full stack dev for Fittomo, a health
+app available on the App Store & Google Play.
 
 I've worked on everything from GPU-accelerated network packet inspection
 to player performance analytics for professional football teams in Japan.
+
+If you're working on something interesting or just want to chat, feel free to reach out!
 
 - 🌍 Based in Vancouver & Tokyo
 - 🔭 Currently exploring binary exploitation, wireless protocols and AI-assisted vulnerability research
