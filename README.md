@@ -6,9 +6,9 @@ Studied Computer Science at the University of Manchester,
 and have worked across Asia, Europe and North America.
 Native Japanese and English speaker.
 
-I previously interned as enterprise security engineer at **Mercari** and co-founded
+I previously interned as an enterprise security engineer at **Mercari** and co-founded
 **LAIVU**, where we've raised $35K+ in investor funding (also had our original
-project featured on **NHK**). These days I'm a full stack dev for Fittomo, a health
+project featured on **NHK**). These days I'm a full-stack dev for Fittomo, a health
 app available on the App Store & Google Play.
 
 I've worked on everything from GPU-accelerated network packet inspection
