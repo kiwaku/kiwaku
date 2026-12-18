@@ -13,7 +13,7 @@ project featured on **NHK**. These days, I'm also building Fittomo, a health
 app available on the App Store.
 
 I've worked on everything from GPU-accelerated network packet inspection
-to player performance analytics for professional football in Japan.
+to player performance analytics for professional football teams in Japan.
 
 - 🌍 Based in Vancouver & Tokyo
 - 🔭 Currently exploring binary exploitation, wireless protocols and AI-assisted vulnerability research
